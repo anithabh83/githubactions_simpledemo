@@ -16,3 +16,9 @@ jobs:
 
       - name: Print message
         run: echo "Hello DevOps"
+
+        - name: Check runner
+  run: |
+    whoami
+    pwd
+    uname -a
